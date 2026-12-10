@@ -8,7 +8,7 @@
   Use: open the Serial Monitor at 115200 baud, set the line ending to "Newline", and type an
   angle in degrees (for example 45, 89, 270, -30). tan(x) = predicted sin / predicted cos.
 
-  Extra commands (used by nanocollect.py, but you can type them too):
+  Extra commands (used by nanocollect.py, to gather information for the report):
     info        board and model details
     bench       time 1000 inferences
     csv <deg>   one machine-readable line: DATA,deg,wrapped_rad,sin,cos,true_sin,true_cos,us
